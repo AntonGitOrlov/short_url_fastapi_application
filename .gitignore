@@ -1,0 +1,13 @@
+# Кэш Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# DB
+*.db
+*.sqlite
+*.sqlite3
+
+# tests
+test.py
